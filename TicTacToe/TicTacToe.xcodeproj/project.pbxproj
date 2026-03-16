@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4E9C266B2F643B1B00DE4431 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4E9C266A2F643B1B00DE4431 /* Launch Screen.storyboard */; };
+		4E9C266D2F643C8F00DE4431 /* AmbientBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C266C2F643C8F00DE4431 /* AmbientBackground.swift */; };
+		4E9C266F2F643CE900DE4431 /* MiniGridIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C266E2F643CE900DE4431 /* MiniGridIcon.swift */; };
+		4E9C26712F643D0200DE4431 /* ScoreBadgeRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26702F643D0200DE4431 /* ScoreBadgeRow.swift */; };
+		4E9C26732F643D0B00DE4431 /* ScoreBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26722F643D0B00DE4431 /* ScoreBadge.swift */; };
+		4E9C26752F643D1500DE4431 /* ModeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26742F643D1500DE4431 /* ModeButton.swift */; };
+		4E9C26772F643D3A00DE4431 /* GameHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26762F643D3A00DE4431 /* GameHeader.swift */; };
+		4E9C26792F643D4500DE4431 /* StatusBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26782F643D4500DE4431 /* StatusBar.swift */; };
+		4E9C267B2F643D5F00DE4431 /* ThinkingDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C267A2F643D5F00DE4431 /* ThinkingDots.swift */; };
+		4E9C267D2F643D6600DE4431 /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C267C2F643D6600DE4431 /* BoardView.swift */; };
+		4E9C267F2F643D6E00DE4431 /* BoardGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C267E2F643D6E00DE4431 /* BoardGrid.swift */; };
+		4E9C26812F643D7600DE4431 /* CellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26802F643D7600DE4431 /* CellView.swift */; };
+		4E9C26832F643D8000DE4431 /* PlayerSymbol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26822F643D8000DE4431 /* PlayerSymbol.swift */; };
+		4E9C26852F643D8600DE4431 /* ScoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26842F643D8600DE4431 /* ScoreView.swift */; };
+		4E9C26872F643D8E00DE4431 /* PlayerScoreCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26862F643D8E00DE4431 /* PlayerScoreCard.swift */; };
+		4E9C26892F643D9800DE4431 /* ActionButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26882F643D9800DE4431 /* ActionButtons.swift */; };
+		4E9C268B2F643DA100DE4431 /* ActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C268A2F643DA100DE4431 /* ActionButton.swift */; };
+		4E9C268D2F643DA800DE4431 /* ResultOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C268C2F643DA800DE4431 /* ResultOverlay.swift */; };
+		4E9C268F2F643DAE00DE4431 /* OverlayButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C268E2F643DAE00DE4431 /* OverlayButton.swift */; };
+		4E9C26912F643DDF00DE4431 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9C26902F643DDF00DE4431 /* GameState.swift */; };
+		4E9C26932F643E3B00DE4431 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4E9C26922F643E3B00DE4431 /* Assets.xcassets */; };
+		A001 /* TicTacToeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B001 /* TicTacToeApp.swift */; };
+		A002 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B002 /* HomeView.swift */; };
+		A003 /* GameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B003 /* GameModel.swift */; };
+		A004 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B004 /* MenuView.swift */; };
+		A005 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B005 /* GameView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4E9C266A2F643B1B00DE4431 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		4E9C266C2F643C8F00DE4431 /* AmbientBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientBackground.swift; sourceTree = "<group>"; };
+		4E9C266E2F643CE900DE4431 /* MiniGridIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniGridIcon.swift; sourceTree = "<group>"; };
+		4E9C26702F643D0200DE4431 /* ScoreBadgeRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreBadgeRow.swift; sourceTree = "<group>"; };
+		4E9C26722F643D0B00DE4431 /* ScoreBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreBadge.swift; sourceTree = "<group>"; };
+		4E9C26742F643D1500DE4431 /* ModeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeButton.swift; sourceTree = "<group>"; };
+		4E9C26762F643D3A00DE4431 /* GameHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHeader.swift; sourceTree = "<group>"; };
+		4E9C26782F643D4500DE4431 /* StatusBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBar.swift; sourceTree = "<group>"; };
+		4E9C267A2F643D5F00DE4431 /* ThinkingDots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThinkingDots.swift; sourceTree = "<group>"; };
+		4E9C267C2F643D6600DE4431 /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
+		4E9C267E2F643D6E00DE4431 /* BoardGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardGrid.swift; sourceTree = "<group>"; };
+		4E9C26802F643D7600DE4431 /* CellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CellView.swift; sourceTree = "<group>"; };
+		4E9C26822F643D8000DE4431 /* PlayerSymbol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerSymbol.swift; sourceTree = "<group>"; };
+		4E9C26842F643D8600DE4431 /* ScoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreView.swift; sourceTree = "<group>"; };
+		4E9C26862F643D8E00DE4431 /* PlayerScoreCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerScoreCard.swift; sourceTree = "<group>"; };
+		4E9C26882F643D9800DE4431 /* ActionButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButtons.swift; sourceTree = "<group>"; };
+		4E9C268A2F643DA100DE4431 /* ActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButton.swift; sourceTree = "<group>"; };
+		4E9C268C2F643DA800DE4431 /* ResultOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultOverlay.swift; sourceTree = "<group>"; };
+		4E9C268E2F643DAE00DE4431 /* OverlayButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayButton.swift; sourceTree = "<group>"; };
+		4E9C26902F643DDF00DE4431 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		4E9C26922F643E3B00DE4431 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4E9C26942F643EF200DE4431 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B001 /* TicTacToeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeApp.swift; sourceTree = "<group>"; };
+		B002 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B003 /* GameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModel.swift; sourceTree = "<group>"; };
+		B004 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		B005 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		PROD1 /* TicTacToe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TicTacToe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FW01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4E7093B42F67DAD8003D24F5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4E9C26922F643E3B00DE4431 /* Assets.xcassets */,
+				4E9C26942F643EF200DE4431 /* Info.plist */,
+				4E9C266A2F643B1B00DE4431 /* Launch Screen.storyboard */,
+				B001 /* TicTacToeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4E7093B52F67DAE3003D24F5 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				4E7093B92F67DB5B003D24F5 /* Logic */,
+				4E7093B82F67DB51003D24F5 /* Views */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		4E7093B62F67DAFE003D24F5 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				4E7093BA2F67DB90003D24F5 /* Board */,
+				4E7093BD2F67DBFE003D24F5 /* Overlays */,
+				4E7093BB2F67DBAC003D24F5 /* Scoring */,
+				4E7093BC2F67DBDD003D24F5 /* UI Elements */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		4E7093B72F67DB0E003D24F5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4E9C266C2F643C8F00DE4431 /* AmbientBackground.swift */,
+				4E9C26762F643D3A00DE4431 /* GameHeader.swift */,
+				4E9C26782F643D4500DE4431 /* StatusBar.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4E7093B82F67DB51003D24F5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B005 /* GameView.swift */,
+				B002 /* HomeView.swift */,
+				B004 /* MenuView.swift */,
+				4E9C26842F643D8600DE4431 /* ScoreView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4E7093B92F67DB5B003D24F5 /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+				B003 /* GameModel.swift */,
+				4E9C26902F643DDF00DE4431 /* GameState.swift */,
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+		4E7093BA2F67DB90003D24F5 /* Board */ = {
+			isa = PBXGroup;
+			children = (
+				4E9C267E2F643D6E00DE4431 /* BoardGrid.swift */,
+				4E9C267C2F643D6600DE4431 /* BoardView.swift */,
+				4E9C26802F643D7600DE4431 /* CellView.swift */,
+			);
+			path = Board;
+			sourceTree = "<group>";
+		};
+		4E7093BB2F67DBAC003D24F5 /* Scoring */ = {
+			isa = PBXGroup;
+			children = (
+				4E9C26862F643D8E00DE4431 /* PlayerScoreCard.swift */,
+				4E9C26722F643D0B00DE4431 /* ScoreBadge.swift */,
+				4E9C26702F643D0200DE4431 /* ScoreBadgeRow.swift */,
+			);
+			path = Scoring;
+			sourceTree = "<group>";
+		};
+		4E7093BC2F67DBDD003D24F5 /* UI Elements */ = {
+			isa = PBXGroup;
+			children = (
+				4E9C268A2F643DA100DE4431 /* ActionButton.swift */,
+				4E9C26882F643D9800DE4431 /* ActionButtons.swift */,
+				4E9C266E2F643CE900DE4431 /* MiniGridIcon.swift */,
+				4E9C26742F643D1500DE4431 /* ModeButton.swift */,
+				4E9C268E2F643DAE00DE4431 /* OverlayButton.swift */,
+				4E9C26822F643D8000DE4431 /* PlayerSymbol.swift */,
+			);
+			path = "UI Elements";
+			sourceTree = "<group>";
+		};
+		4E7093BD2F67DBFE003D24F5 /* Overlays */ = {
+			isa = PBXGroup;
+			children = (
+				4E9C268C2F643DA800DE4431 /* ResultOverlay.swift */,
+				4E9C267A2F643D5F00DE4431 /* ThinkingDots.swift */,
+			);
+			path = Overlays;
+			sourceTree = "<group>";
+		};
+		APPGRP /* TicTacToe */ = {
+			isa = PBXGroup;
+			children = (
+				4E7093B42F67DAD8003D24F5 /* App */,
+				4E7093B62F67DAFE003D24F5 /* Components */,
+				4E7093B52F67DAE3003D24F5 /* Game */,
+				4E7093B72F67DB0E003D24F5 /* Shared */,
+			);
+			path = TicTacToe;
+			sourceTree = "<group>";
+		};
+		PRODGRP /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD1 /* TicTacToe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ROOT = {
+			isa = PBXGroup;
+			children = (
+				APPGRP /* TicTacToe */,
+				PRODGRP /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TARGET1 /* TicTacToe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFGLIST1 /* Build configuration list for PBXNativeTarget "TicTacToe" */;
+			buildPhases = (
+				SRC01 /* Sources */,
+				FW01 /* Frameworks */,
+				RES01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TicTacToe;
+			productName = TicTacToe;
+			productReference = PROD1 /* TicTacToe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJ1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					TARGET1 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = CFGLIST2 /* Build configuration list for PBXProject "TicTacToe" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ROOT;
+			productRefGroup = PRODGRP /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TARGET1 /* TicTacToe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RES01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E9C26932F643E3B00DE4431 /* Assets.xcassets in Resources */,
+				4E9C266B2F643B1B00DE4431 /* Launch Screen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SRC01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E9C26732F643D0B00DE4431 /* ScoreBadge.swift in Sources */,
+				4E9C26852F643D8600DE4431 /* ScoreView.swift in Sources */,
+				4E9C26912F643DDF00DE4431 /* GameState.swift in Sources */,
+				4E9C26712F643D0200DE4431 /* ScoreBadgeRow.swift in Sources */,
+				4E9C268B2F643DA100DE4431 /* ActionButton.swift in Sources */,
+				4E9C26832F643D8000DE4431 /* PlayerSymbol.swift in Sources */,
+				4E9C26752F643D1500DE4431 /* ModeButton.swift in Sources */,
+				4E9C266F2F643CE900DE4431 /* MiniGridIcon.swift in Sources */,
+				4E9C26872F643D8E00DE4431 /* PlayerScoreCard.swift in Sources */,
+				A001 /* TicTacToeApp.swift in Sources */,
+				4E9C266D2F643C8F00DE4431 /* AmbientBackground.swift in Sources */,
+				4E9C26812F643D7600DE4431 /* CellView.swift in Sources */,
+				4E9C268F2F643DAE00DE4431 /* OverlayButton.swift in Sources */,
+				A002 /* HomeView.swift in Sources */,
+				4E9C267F2F643D6E00DE4431 /* BoardGrid.swift in Sources */,
+				A003 /* GameModel.swift in Sources */,
+				4E9C26892F643D9800DE4431 /* ActionButtons.swift in Sources */,
+				A004 /* MenuView.swift in Sources */,
+				4E9C26792F643D4500DE4431 /* StatusBar.swift in Sources */,
+				4E9C26772F643D3A00DE4431 /* GameHeader.swift in Sources */,
+				4E9C268D2F643DA800DE4431 /* ResultOverlay.swift in Sources */,
+				4E9C267D2F643D6600DE4431 /* BoardView.swift in Sources */,
+				A005 /* GameView.swift in Sources */,
+				4E9C267B2F643D5F00DE4431 /* ThinkingDots.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CFG01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNINITIALIZED = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFG02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNINITIALIZED = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CFG03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TicTacToe/App/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TicTacToe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CFG04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TicTacToe/App/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TicTacToe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CFGLIST1 /* Build configuration list for PBXNativeTarget "TicTacToe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG03 /* Debug */,
+				CFG04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFGLIST2 /* Build configuration list for PBXProject "TicTacToe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG01 /* Debug */,
+				CFG02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJ1 /* Project object */;
+}
